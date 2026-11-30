@@ -1,0 +1,26 @@
+{
+  "name": "@live-activity/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WebSocket fan-out server with per-channel sequence numbers, snapshots, heartbeats and a backpressure guard.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@live-activity/shared": "0.1.0",
+    "ws": "^8.18.3",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "tsup": "^8.5.1",
+    "tsx": "^4.23.15"
+  }
+}
